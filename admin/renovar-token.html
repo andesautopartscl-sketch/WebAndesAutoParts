@@ -83,8 +83,7 @@
       "https://auth.mercadolibre.cl/authorization?response_type=code&client_id=" +
       CLIENT_ID +
       "&redirect_uri=" +
-      encodeURIComponent(REDIRECT_URI) +
-      "&scope=offline_access%20read";
+      encodeURIComponent(REDIRECT_URI);
 
     const btnAuth = document.getElementById("btn-auth");
     const step2 = document.getElementById("step2");

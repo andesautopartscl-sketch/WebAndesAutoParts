@@ -31,7 +31,7 @@ if [ -z "$ML_CLIENT_SECRET" ]; then
   exit 1
 fi
 
-AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=$(python3 -c "import urllib.parse; print(urllib.parse.quote('${ML_REDIRECT_URI}', safe=''))" 2>/dev/null || node -e "console.log(encodeURIComponent(process.argv[1]))" "$ML_REDIRECT_URI")&scope=offline_access%20read"
+AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=$(python3 -c "import urllib.parse; print(urllib.parse.quote('${ML_REDIRECT_URI}', safe=''))" 2>/dev/null || node -e "console.log(encodeURIComponent(process.argv[1]))" "$ML_REDIRECT_URI")"
 
 echo "=============================================="
 echo " Renovación de token Mercado Libre"

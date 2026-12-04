@@ -109,14 +109,14 @@ function buildMlAuthUrl(env) {
   const redirectUri =
     env.ML_REDIRECT_URI ||
     "https://andesautoparts.cl/admin/renovar-token.html";
-  // Solo offline_access y read. "write" pide datos de la cuenta que ML
-  // rechaza con "no podemos compartir". offline_access es el que entrega
-  // el refresh_token para renovar sin volver a entrar.
+  // Sin scope en la URL. Pedirlo a mano hace que Mercado Libre muestre
+  // "no podemos compartir" porque la app no está certificada y tiene
+  // permisos de datos de la cuenta. El refresh sale si en el DevCenter
+  // Publicación y sincronización tiene Acceso offline.
   const params = new URLSearchParams({
     response_type: "code",
     client_id: clientId,
     redirect_uri: redirectUri,
-    scope: "offline_access read",
   });
   return `https://auth.mercadolibre.cl/authorization?${params.toString()}`;
 }

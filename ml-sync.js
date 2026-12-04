@@ -80,7 +80,6 @@ function authUrl(clientId, redirectUri, site = "cl") {
     response_type: "code",
     client_id: clientId,
     redirect_uri: redirectUri,
-    scope: "offline_access read",
   });
   return `https://${host}/authorization?${params}`;
 }

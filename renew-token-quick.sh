@@ -43,7 +43,7 @@ encode_uri() {
 }
 
 REDIRECT_ENC="$(encode_uri "$ML_REDIRECT_URI")"
-AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=${REDIRECT_ENC}&scope=offline_access%20read"
+AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=${REDIRECT_ENC}"
 
 echo "=============================================="
 echo " Renovación rápida — Mercado Libre → Worker"
