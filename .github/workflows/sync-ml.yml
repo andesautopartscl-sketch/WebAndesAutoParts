@@ -2,8 +2,9 @@ name: Sincronizar catálogo Mercado Libre
 
 on:
   schedule:
-    # 08:00 hora de Chile (UTC-3 aprox.) → 11:00 UTC
-    - cron: "0 11 * * *"
+    # Cada 3 horas. El access token de ML dura 3–6 h; el Worker lo renueva
+    # con el refresh_token antes de sincronizar.
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 jobs:
@@ -26,7 +27,7 @@ jobs:
           fi
 
           BASE="${WORKER_URL%/}"
-          AUTH_URL_DEFAULT="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=2004412570250603&redirect_uri=https%3A%2F%2Fandesautoparts.cl%2F&scope=offline_access+read+write"
+          AUTH_URL_DEFAULT="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=2004412570250603&redirect_uri=https%3A%2F%2Fandesautoparts.cl%2Fadmin%2Frenovar-token.html&scope=offline_access%20read"
           ADMIN_RENEW_URL="https://andesautoparts.cl/admin/renovar-token.html"
 
           AUTH_URL="$AUTH_URL_DEFAULT"
@@ -51,9 +52,9 @@ jobs:
                 echo " TOKEN ML EXPIRADO — RENOVACIÓN REQUERIDA"
                 echo "=============================================="
                 echo ""
-                echo "El access_token de Mercado Libre vence cada ~6 horas."
+                echo "El Worker no pudo renovar el token solo (falta refresh_token o Mercado Libre lo revocó)."
                 echo ""
-                echo "Renueva el token con un clic (panel admin):"
+                echo "Autoriza una vez en el panel. Después el sync lo renueva cada día:"
                 echo ""
                 echo "   ${ADMIN_RENEW_URL}"
                 echo ""

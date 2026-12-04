@@ -59,9 +59,10 @@
 <body>
   <div class="wrap">
     <h1>Panel Admin - Renovar Token ML</h1>
-    <p class="sub">Renueva el access_token y sincroniza el catálogo con un solo clic tras autorizar en Mercado Libre.</p>
+    <p class="sub">Autoriza una vez. Después el sync de cada mañana renueva el token solo y no vuelven los correos de GitHub.</p>
 
     <a id="btn-auth" class="btn" href="#">Autorizar en Mercado Libre</a>
+    <p class="sub">Entra con la cuenta dueña de la tienda, no con un colaborador. En la app de Mercado Libre el Redirect URI tiene que ser exactamente https://andesautoparts.cl/admin/renovar-token.html</p>
 
     <div id="step2" class="panel hidden">
       <h2>Código de autorización</h2>
@@ -83,7 +84,7 @@
       CLIENT_ID +
       "&redirect_uri=" +
       encodeURIComponent(REDIRECT_URI) +
-      "&scope=offline_access+read+write";
+      "&scope=offline_access%20read";
 
     const btnAuth = document.getElementById("btn-auth");
     const step2 = document.getElementById("step2");
@@ -235,7 +236,7 @@
           log("Guardando token en Worker (KV)...", "pending");
           await pushTokenToWorker(accessToken);
         }
-        log("✓ Token renovado y guardado en KV", "ok");
+        log(workerData && workerData.message ? workerData.message : "✓ Token renovado y guardado", alreadySaved && workerData && workerData.refresh_saved === false ? "pending" : "ok");
 
         if (window.history && window.history.replaceState) {
           window.history.replaceState({}, "", window.location.pathname);

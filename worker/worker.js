@@ -28,6 +28,8 @@ const BANNERS_CORREO = {
 
 const API = "https://api.mercadolibre.com";
 const KV_TOKEN_KEY = "ML_ACCESS_TOKEN";
+const KV_REFRESH_KEY = "ML_REFRESH_TOKEN";
+const KV_EXPIRES_KEY = "ML_TOKEN_EXPIRES_AT";
 const KV_SYNC_IDS = "SYNC_ITEM_IDS";
 const KV_SYNC_PRODUCTOS = "SYNC_PARTIAL_PRODUCTOS";
 const KV_SYNC_META = "SYNC_META";
@@ -106,12 +108,15 @@ function buildMlAuthUrl(env) {
   const clientId = env.ML_CLIENT_ID || "2004412570250603";
   const redirectUri =
     env.ML_REDIRECT_URI ||
-    "https://andesautoparts.cl/";
+    "https://andesautoparts.cl/admin/renovar-token.html";
+  // Solo offline_access y read. "write" pide datos de la cuenta que ML
+  // rechaza con "no podemos compartir". offline_access es el que entrega
+  // el refresh_token para renovar sin volver a entrar.
   const params = new URLSearchParams({
     response_type: "code",
     client_id: clientId,
     redirect_uri: redirectUri,
-    scope: "offline_access read write",
+    scope: "offline_access read",
   });
   return `https://auth.mercadolibre.cl/authorization?${params.toString()}`;
 }
@@ -124,14 +129,13 @@ function handleAuthUrl(env) {
     client_id: env.ML_CLIENT_ID || "2004412570250603",
     redirect_uri:
       env.ML_REDIRECT_URI ||
-      "https://andesautoparts.cl/",
-    scope: "offline_access read write",
+      "https://andesautoparts.cl/admin/renovar-token.html",
     renew_script: "./renew-token-quick.sh",
     instructions: [
-      "Abre auth_url en el navegador (cuenta administrador del vendedor ML).",
-      "Tras autorizar, copia la URL completa de redirección o solo el parámetro code=TG-...",
-      "Ejecuta ./renew-token-quick.sh en tu PC y pega la URL o el código.",
-      "El script sube el token al Worker y prueba /sync automáticamente.",
+      "Abre auth_url con la cuenta dueña de la tienda (no un colaborador).",
+      "El Redirect URI de la app en Mercado Libre tiene que ser exactamente el de redirect_uri.",
+      "Al autorizar, el panel guarda access_token y refresh_token.",
+      "El sync diario renueva el token solo. No hay que volver a entrar cada mañana.",
     ],
   });
 }
@@ -155,6 +159,120 @@ async function setMlAccessToken(env, token) {
     await new Promise((r) => setTimeout(r, 80 * (attempt + 1)));
   }
   throw new Error("KV no confirmó el token guardado (ML_ACCESS_TOKEN)");
+}
+
+async function getMlRefreshToken(env) {
+  if (env.TOKEN_KV) {
+    const fromKv = await env.TOKEN_KV.get(KV_REFRESH_KEY);
+    if (fromKv) return fromKv;
+  }
+  return (env.ML_REFRESH_TOKEN || "").trim();
+}
+
+async function setMlRefreshToken(env, token) {
+  if (!env.TOKEN_KV) {
+    throw new Error("TOKEN_KV no configurado en el Worker");
+  }
+  await env.TOKEN_KV.put(KV_REFRESH_KEY, token);
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const stored = await env.TOKEN_KV.get(KV_REFRESH_KEY);
+    if (stored === token) return;
+    await new Promise((r) => setTimeout(r, 80 * (attempt + 1)));
+  }
+  throw new Error("KV no confirmó el refresh_token guardado");
+}
+
+async function saveMlTokenPair(env, tokenData) {
+  if (tokenData.refresh_token) {
+    await setMlRefreshToken(env, tokenData.refresh_token);
+  }
+  const expiresIn = Number(tokenData.expires_in) || 21600;
+  if (env.TOKEN_KV) {
+    const expiresAt = Date.now() + Math.max(120, expiresIn - 300) * 1000;
+    await env.TOKEN_KV.put(KV_EXPIRES_KEY, String(expiresAt));
+  }
+  await setMlAccessToken(env, tokenData.access_token);
+  return { refreshSaved: Boolean(tokenData.refresh_token) };
+}
+
+async function refreshMlAccessToken(env) {
+  const refreshToken = await getMlRefreshToken(env);
+  if (!refreshToken) {
+    const err = new Error("TOKEN_EXPIRED");
+    err.code = "TOKEN_EXPIRED";
+    err.status = 401;
+    err.details = "No hay refresh_token guardado";
+    throw err;
+  }
+  const clientSecret = (env.ML_CLIENT_SECRET || "").trim();
+  if (!clientSecret) {
+    const err = new Error("ML_CLIENT_SECRET no configurado en el Worker");
+    err.code = "MISSING_CLIENT_SECRET";
+    throw err;
+  }
+  const tokenRes = await fetch(`${API}/oauth/token`, {
+    method: "POST",
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/x-www-form-urlencoded",
+    },
+    body: new URLSearchParams({
+      grant_type: "refresh_token",
+      client_id: env.ML_CLIENT_ID || "2004412570250603",
+      client_secret: clientSecret,
+      refresh_token: refreshToken,
+    }),
+  });
+  let tokenData = {};
+  try {
+    tokenData = await tokenRes.json();
+  } catch {
+    tokenData = {};
+  }
+  if (!tokenRes.ok || !tokenData.access_token) {
+    const err = new Error("TOKEN_EXPIRED");
+    err.code = "TOKEN_EXPIRED";
+    err.status = 401;
+    err.details =
+      tokenData.error_description ||
+      tokenData.message ||
+      tokenData.error ||
+      "No se pudo renovar con refresh_token";
+    throw err;
+  }
+  // El refresh_token de ML es de un solo uso: hay que guardar el nuevo.
+  if (!tokenData.refresh_token && env.TOKEN_KV) {
+    await env.TOKEN_KV.delete(KV_REFRESH_KEY);
+  }
+  await saveMlTokenPair(env, tokenData);
+  return tokenData.access_token;
+}
+
+async function accessTokenForSync(env) {
+  const access = await getMlAccessToken(env);
+  const refresh = await getMlRefreshToken(env);
+  if (!refresh) return access;
+  let exp = 0;
+  if (env.TOKEN_KV) {
+    const raw = await env.TOKEN_KV.get(KV_EXPIRES_KEY);
+    exp = raw ? parseInt(raw, 10) || 0 : 0;
+  }
+  if (!access || (exp && Date.now() >= exp)) {
+    return refreshMlAccessToken(env);
+  }
+  return access;
+}
+
+function tokenExpiredBody(env, err) {
+  return {
+    ok: false,
+    error: "TOKEN_EXPIRED",
+    message:
+      "El token de Mercado Libre venció y no se pudo renovar solo. Autoriza una vez en el panel; después el sync lo renueva cada día.",
+    auth_url: buildMlAuthUrl(env),
+    renew_page: "https://andesautoparts.cl/admin/renovar-token.html",
+    details: err && err.details ? err.details : undefined,
+  };
 }
 
 async function kvGetJson(env, key) {
@@ -571,23 +689,35 @@ async function githubCommitCatalog(env, content, productos) {
 }
 
 async function handleSync(request, env) {
-  const accessToken = await getMlAccessToken(env);
-  if (!accessToken) {
-    return json(
-      {
-        ok: false,
-        error: "MISSING_TOKEN",
-        message: "ML_ACCESS_TOKEN no configurado. Ejecuta renew-token.sh",
-      },
-      500
-    );
-  }
   if (!env.GITHUB_TOKEN) {
     return json(
       {
         ok: false,
         error: "MISSING_GITHUB_TOKEN",
         message: "GITHUB_TOKEN no configurado en el Worker",
+      },
+      500
+    );
+  }
+
+  let accessToken;
+  try {
+    accessToken = await accessTokenForSync(env);
+  } catch (err) {
+    if (err.code === "TOKEN_EXPIRED") {
+      return json(tokenExpiredBody(env, err), 401);
+    }
+    return json(
+      { ok: false, error: "SYNC_FAILED", message: err.message || String(err) },
+      500
+    );
+  }
+  if (!accessToken) {
+    return json(
+      {
+        ok: false,
+        error: "MISSING_TOKEN",
+        message: "ML_ACCESS_TOKEN no configurado. Autoriza una vez en el panel admin.",
       },
       500
     );
@@ -613,7 +743,14 @@ async function handleSync(request, env) {
       }
     }
 
-    const batch = await processSyncBatch(accessToken, env, offset);
+    let batch;
+    try {
+      batch = await processSyncBatch(accessToken, env, offset);
+    } catch (err) {
+      if (err.code !== "TOKEN_EXPIRED") throw err;
+      accessToken = await refreshMlAccessToken(env);
+      batch = await processSyncBatch(accessToken, env, offset);
+    }
 
     if (!batch.done) {
       return json({
@@ -651,20 +788,7 @@ async function handleSync(request, env) {
     });
   } catch (err) {
     if (err.code === "TOKEN_EXPIRED") {
-      const authUrl = buildMlAuthUrl(env);
-      return json(
-        {
-          ok: false,
-          error: "TOKEN_EXPIRED",
-          message:
-            "Token ML expirado (válido ~6 h). Renueva con ./renew-token-quick.sh",
-          auth_url: authUrl,
-          renew_script: "./renew-token-quick.sh",
-          hint: "Abre auth_url, autoriza, y ejecuta renew-token-quick.sh con el código TG-...",
-          details: err.details,
-        },
-        401
-      );
+      return json(tokenExpiredBody(env, err), 401);
     }
     return json(
       {
@@ -737,8 +861,9 @@ async function handleExchangeCode(request, env) {
     );
   }
 
+  let saved;
   try {
-    await setMlAccessToken(env, tokenData.access_token);
+    saved = await saveMlTokenPair(env, tokenData);
   } catch (err) {
     return json(
       {
@@ -752,11 +877,13 @@ async function handleExchangeCode(request, env) {
 
   return json({
     ok: true,
-    access_token: tokenData.access_token,
     expires_in: tokenData.expires_in || null,
+    refresh_saved: saved.refreshSaved,
     kv_key: KV_TOKEN_KEY,
     kv_saved: true,
-    message: "Token guardado en KV",
+    message: saved.refreshSaved
+      ? "Token guardado. El sync diario lo renueva solo."
+      : "Token guardado, pero Mercado Libre no entregó refresh_token. Habrá que autorizar de nuevo cuando venza.",
   });
 }
 
@@ -768,6 +895,7 @@ async function handleUpdateToken(request, env) {
     return json({ ok: false, error: "INVALID_JSON" }, 400);
   }
   const token = (body.access_token || body.token || "").trim();
+  const refreshToken = (body.refresh_token || "").trim();
   if (!token) {
     return json(
       {
@@ -795,10 +923,17 @@ async function handleUpdateToken(request, env) {
   }
 
   try {
-    await setMlAccessToken(env, token);
+    await saveMlTokenPair(env, {
+      access_token: token,
+      refresh_token: refreshToken || undefined,
+      expires_in: body.expires_in,
+    });
     return json({
       ok: true,
-      message: "ML_ACCESS_TOKEN guardado en KV",
+      message: refreshToken
+        ? "Token y refresh_token guardados. El sync diario se renueva solo."
+        : "ML_ACCESS_TOKEN guardado en KV",
+      refresh_saved: Boolean(refreshToken),
       token_preview: token.slice(0, 24) + "...",
       updated_at: new Date().toISOString(),
     });
@@ -846,10 +981,12 @@ export default {
 
     if (path === "/health" || (path === "/" && request.method === "GET")) {
       const hasToken = Boolean(await getMlAccessToken(env));
+      const hasRefresh = Boolean(await getMlRefreshToken(env));
       return jsonReq({
         ok: true,
         service: "andes-autoparts-ml-sync",
         token_configured: hasToken,
+        refresh_configured: hasRefresh,
         pedidos_configurados: Boolean((env.RESEND_API_KEY || "").trim()),
         clientes_db: Boolean(env.CLIENTES_DB),
         endpoints: [

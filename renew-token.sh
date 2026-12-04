@@ -19,7 +19,7 @@ load_env
 
 ML_CLIENT_ID="${ML_CLIENT_ID:-2004412570250603}"
 ML_CLIENT_SECRET="${ML_CLIENT_SECRET:-}"
-ML_REDIRECT_URI="${ML_REDIRECT_URI:-https://andesautoparts.cl/}"
+ML_REDIRECT_URI="${ML_REDIRECT_URI:-https://andesautoparts.cl/admin/renovar-token.html}"
 WORKER_SYNC_URL="${WORKER_SYNC_URL:-}"
 WORKER_SYNC_SECRET="${WORKER_SYNC_SECRET:-}"
 CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-}"
@@ -31,7 +31,7 @@ if [ -z "$ML_CLIENT_SECRET" ]; then
   exit 1
 fi
 
-AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=$(python3 -c "import urllib.parse; print(urllib.parse.quote('${ML_REDIRECT_URI}', safe=''))" 2>/dev/null || node -e "console.log(encodeURIComponent(process.argv[1]))" "$ML_REDIRECT_URI")&scope=read+write"
+AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=$(python3 -c "import urllib.parse; print(urllib.parse.quote('${ML_REDIRECT_URI}', safe=''))" 2>/dev/null || node -e "console.log(encodeURIComponent(process.argv[1]))" "$ML_REDIRECT_URI")&scope=offline_access%20read"
 
 echo "=============================================="
 echo " Renovación de token Mercado Libre"
@@ -89,17 +89,22 @@ fi
 
 echo "   access_token obtenido: ${ACCESS_TOKEN:0:28}..."
 
+REFRESH=$(echo "$TOKEN_JSON" | node -pe "try{process.stdout.write(JSON.parse(require('fs').readFileSync(0,'utf8')).refresh_token||'')}catch(e){}" 2>/dev/null || true)
+
 update_local_env() {
   local tmp
   tmp="$(mktemp)"
   if [ -f "$ENV_FILE" ]; then
-    grep -v '^ML_ACCESS_TOKEN=' "$ENV_FILE" | grep -v '^ML_AUTH_CODE=' > "$tmp" || true
+    grep -v '^ML_ACCESS_TOKEN=' "$ENV_FILE" | grep -v '^ML_REFRESH_TOKEN=' | grep -v '^ML_AUTH_CODE=' > "$tmp" || true
   else
     : > "$tmp"
   fi
   {
     cat "$tmp"
     echo "ML_ACCESS_TOKEN=${ACCESS_TOKEN}"
+    if [ -n "$REFRESH" ]; then
+      echo "ML_REFRESH_TOKEN=${REFRESH}"
+    fi
   } > "$ENV_FILE"
   rm -f "$tmp"
   echo "4) .env local actualizado"
@@ -114,7 +119,7 @@ if [ -n "$WORKER_SYNC_URL" ] && [ -n "$WORKER_SYNC_SECRET" ]; then
   RESP=$(curl -sS -w "\n%{http_code}" -X POST "${BASE}/update-token" \
     -H "Authorization: Bearer ${WORKER_SYNC_SECRET}" \
     -H "Content-Type: application/json" \
-    -d "{\"access_token\":\"${ACCESS_TOKEN}\"}")
+    -d "{\"access_token\":\"${ACCESS_TOKEN}\",\"refresh_token\":\"${REFRESH}\"}")
   HTTP=$(echo "$RESP" | tail -n1)
   BODY=$(echo "$RESP" | sed '$d')
   echo "$BODY"

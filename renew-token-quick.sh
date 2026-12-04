@@ -19,7 +19,7 @@ load_env
 
 ML_CLIENT_ID="${ML_CLIENT_ID:-2004412570250603}"
 ML_CLIENT_SECRET="${ML_CLIENT_SECRET:-}"
-ML_REDIRECT_URI="${ML_REDIRECT_URI:-https://andesautoparts.cl/}"
+ML_REDIRECT_URI="${ML_REDIRECT_URI:-https://andesautoparts.cl/admin/renovar-token.html}"
 WORKER_SYNC_URL="${WORKER_SYNC_URL:-}"
 WORKER_SYNC_SECRET="${WORKER_SYNC_SECRET:-}"
 
@@ -43,7 +43,7 @@ encode_uri() {
 }
 
 REDIRECT_ENC="$(encode_uri "$ML_REDIRECT_URI")"
-AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=${REDIRECT_ENC}&scope=offline_access+read+write"
+AUTH_URL="https://auth.mercadolibre.cl/authorization?response_type=code&client_id=${ML_CLIENT_ID}&redirect_uri=${REDIRECT_ENC}&scope=offline_access%20read"
 
 echo "=============================================="
 echo " Renovación rápida — Mercado Libre → Worker"
@@ -124,7 +124,7 @@ BASE="${WORKER_SYNC_URL%/}"
 UPDATE_RESP=$(curl -sS -w "\n%{http_code}" -X POST "${BASE}/update-token" \
   -H "Authorization: Bearer ${WORKER_SYNC_SECRET}" \
   -H "Content-Type: application/json" \
-  -d "{\"token\":\"${ACCESS_TOKEN}\"}")
+  -d "{\"access_token\":\"${ACCESS_TOKEN}\",\"refresh_token\":\"${REFRESH}\"}")
 UPDATE_HTTP=$(echo "$UPDATE_RESP" | tail -n1)
 UPDATE_BODY=$(echo "$UPDATE_RESP" | sed '$d')
 echo "$UPDATE_BODY"

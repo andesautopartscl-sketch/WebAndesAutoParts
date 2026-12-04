@@ -14,7 +14,7 @@ Cloudflare Worker  ──►  API Mercado Libre
 data/productos.json  en rama main  ──►  GitHub Pages
 ```
 
-Mercado Libre **no entrega `refresh_token`** para esta aplicación, por lo que el token se renueva manualmente con `renew-token.sh` cuando expire (~6 horas de uso activo; en la práctica conviene renovar si el sync falla).
+El access token de Mercado Libre dura unas 6 horas. Al autorizar, la app también entrega un `refresh_token`: el Worker lo guarda y lo renueva solo en cada sync. Hay que volver a autorizar a mano solo si Mercado Libre revoca ese refresh (cambio de clave, o 6 meses sin usarlo).
 
 ---
 
