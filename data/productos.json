@@ -140,7 +140,7 @@
     "imagen": "https://http2.mlstatic.com/D_917115-MLC105257826511_012026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1831417237-axiales-de-direccion-par-koreanos-jac-s3-js3-y-grand-s3-_JM",
     "categoria": "MLC425021",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -307,18 +307,6 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_601410-MLC100509631119_122025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1777566427-balatas-freno-de-mano-jmc-new-vigus-work-25-2024-4x2-y-4x4-_JM",
-    "categoria": "MLC373140",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC2848873040",
-    "sku": "JX247AA",
-    "titulo": "Balatas O Patines De Freno Jac X200 2.0 Diésel",
-    "precio": 65990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_617259-MLC120560840861_102026-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-2848873040-balatas-o-patines-de-freno-jac-x200-20-diesel-_JM",
     "categoria": "MLC373140",
     "stock": 1,
     "condicion": "new"
@@ -506,13 +494,13 @@
   {
     "id": "MLC2843768692",
     "sku": "kit11AA",
-    "titulo": "Bandejas Inferiores (par) Jac X200 2.0 Diésel",
+    "titulo": "Bandejas Inferiores (par) Jac X200 2.0 Diésel 2016-2018",
     "precio": 130990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_939414-MLC88776833956_082025-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-2843768692-bandejas-inferiores-par-jac-x200-20-diesel-_JM",
+    "link": "https://articulo.mercadolibre.cl/MLC-2843768692-bandejas-inferiores-par-jac-x200-20-diesel-2016-2018-_JM",
     "categoria": "MLC161582",
-    "stock": 1,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -548,7 +536,7 @@
     "imagen": "https://http2.mlstatic.com/D_852687-MLC110459229108_052026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1953809567-bieletas-barra-estabilizadora-del-par-dongfeng-t5-evo-_JM",
     "categoria": "MLC179512",
-    "stock": 3,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -708,6 +696,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC2107782659",
+    "sku": "OMC5032AA",
+    "titulo": "Bisel Optico Inferior Izquierdo (original) Omoda C5 1.5 /1.6 Negro",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_628689-MLC114119064172_082026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2107782659-bisel-optico-inferior-izquierdo-original-omoda-c5-15-16-negro-_JM",
+    "categoria": "MLC447349",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC1666618017",
     "sku": "TX707AA",
     "titulo": "Bobinas De Encendido (kit) Chery Tiggo 2 1.5 2015-2022",
@@ -792,6 +792,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4749214236",
+    "sku": "RX5040AA",
+    "titulo": "Bomba De Agua Para Mg Rx5 1.5t / Hs 1.5t / Gs 1.5t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_730667-MLC121309671208_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749214236-bomba-de-agua-para-mg-rx5-15t-hs-15t-gs-15t-_JM",
+    "categoria": "MLC161655",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC3114526538",
     "sku": "JX248CAA",
     "titulo": "Bomba De Embrague (coreana) Jac X200 2.0 2016-2024",
@@ -872,7 +884,7 @@
     "imagen": "https://http2.mlstatic.com/D_850891-MLC93860865190_102025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3198313738-bujias-juego-punta-de-iridium-ngk-kaiyi-x3-15-_JM",
     "categoria": "MLC441075",
-    "stock": 6,
+    "stock": 5,
     "condicion": "new"
   },
   {
@@ -1040,7 +1052,7 @@
     "imagen": "https://http2.mlstatic.com/D_935313-MLC106106550249_012026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3547047806-bujias-punta-de-iridium-ngk-juego-changan-cs55-plus-15-_JM",
     "categoria": "MLC441075",
-    "stock": 1,
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -1049,10 +1061,10 @@
     "titulo": "Bujias Punta De Iridium Ngk (juego) Changan Cx70 1.5 Turbo",
     "precio": 49990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_930507-MLC87847689906_072025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_749808-MLC122737357601_112026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2978941822-bujias-punta-de-iridium-ngk-juego-changan-cx70-15-turbo-_JM",
     "categoria": "MLC441075",
-    "stock": 1,
+    "stock": 5,
     "condicion": "new"
   },
   {
@@ -1064,7 +1076,7 @@
     "imagen": "https://http2.mlstatic.com/D_723115-MLC99153020254_112025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3363537176-bujias-punta-de-iridium-ngk-juego-chery-tiggo-2-pro-10t-_JM",
     "categoria": "MLC441075",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -1076,7 +1088,7 @@
     "imagen": "https://http2.mlstatic.com/D_979695-MLC99152775984_112025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1767846601-bujias-punta-de-iridium-ngk-juego-chery-tiggo-7-7-pro-15-_JM",
     "categoria": "MLC441075",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -1099,6 +1111,30 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_891671-MLC106098234477_012026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1842831461-bujias-punta-de-iridium-ngk-juego-chery-tiggo-9-20t-_JM",
+    "categoria": "MLC441075",
+    "stock": 4,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2454119883",
+    "sku": "T3311AA",
+    "titulo": "Bujías Punta De Iridium Ngk (juego) Jetour X70 Plus 1.5/1.6",
+    "precio": 54990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_730948-MLC122515127031_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2454119883-bujias-punta-de-iridium-ngk-juego-jetour-x70-plus-1516-_JM",
+    "categoria": "MLC441075",
+    "stock": 4,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4727578986",
+    "sku": "T3311AA",
+    "titulo": "Bujías Punta De Iridium Ngk (juego) Jetour X90 Plus 2.0t",
+    "precio": 54990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_951251-MLC122513091497_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4727578986-bujias-punta-de-iridium-ngk-juego-jetour-x90-plus-20t-_JM",
     "categoria": "MLC441075",
     "stock": 4,
     "condicion": "new"
@@ -1160,7 +1196,7 @@
     "imagen": "https://http2.mlstatic.com/D_988249-MLC99633063909_112025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1574533475-bujias-punta-de-iridium-ngk-juego-chery-tiggo-8-pro-16-_JM",
     "categoria": "MLC441075",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -1232,7 +1268,7 @@
     "imagen": "https://http2.mlstatic.com/D_721250-MLC95630028932_102025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1731173211-cazoleta-delantera-con-rodamiento-par-jac-s2-15js2-15-_JM",
     "categoria": "MLC161578",
-    "stock": 1,
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -1272,18 +1308,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC2937635538",
-    "sku": "MAX176AA",
-    "titulo": "Cazoletas Delanteras (par) Maxus V80 2.5 2013-2024",
-    "precio": 79990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_672171-MLC119200681691_102026-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-2937635538-cazoletas-delanteras-par-maxus-v80-25-2013-2024-_JM",
-    "categoria": "MLC161578",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
     "id": "MLC2890446466",
     "sku": "kit48AA",
     "titulo": "Cazoletas Delanteras Con Rodamiento (kit) Maxus G10 1.9/2.0",
@@ -1317,30 +1341,6 @@
     "link": "https://articulo.mercadolibre.cl/MLC-2852457600-ciguenal-karry-q22-15-_JM",
     "categoria": "MLC59877",
     "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC1578323645",
-    "sku": "230002AA",
-    "titulo": "Cilindro De Freno Great Wall Wingle 5 4x2 Y 4x4 2012-2023",
-    "precio": 24990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_852517-MLC91515558771_092025-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-1578323645-cilindro-de-freno-great-wall-wingle-5-4x2-y-4x4-2012-2023-_JM",
-    "categoria": "MLC176304",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC4296999524",
-    "sku": "230002XAA",
-    "titulo": "Cilindro De Freno Great Wall Wingle 7 4x2 2018-2026",
-    "precio": 26990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_828687-MLC114317123244_082026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-4296999524-cilindro-de-freno-great-wall-wingle-7-4x2-2018-2026-_JM",
-    "categoria": "MLC176304",
-    "stock": 4,
     "condicion": "new"
   },
   {
@@ -1416,30 +1416,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC2840384416",
-    "sku": "T33804AA",
-    "titulo": "Correa De Accesorios (americana) Chery Tiggo 7 Pro 1.5",
-    "precio": 28990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_827273-MLC88554551059_072025-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-2840384416-correa-de-accesorios-americana-chery-tiggo-7-pro-15-_JM",
-    "categoria": "MLC373343",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC3372531672",
-    "sku": "T33804LAA",
-    "titulo": "Correa De Accesorios (americana) Exeed Lx 1.5t Unlimited",
-    "precio": 29990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_624667-MLC99450028060_112025-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-3372531672-correa-de-accesorios-americana-exeed-lx-15t-unlimited-_JM",
-    "categoria": "MLC373343",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
     "id": "MLC2878505688",
     "sku": "VGE6443AA",
     "titulo": "Correa De Accesorios (corta) Jmc Vigus Work 2.5 2019-2024",
@@ -1461,6 +1437,42 @@
     "link": "https://articulo.mercadolibre.cl/MLC-1602354539-correa-de-accesorios-larga-jmc-vigus-work-25-2019-2024-_JM",
     "categoria": "MLC373343",
     "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2840384416",
+    "sku": "T33804AA",
+    "titulo": "Correa De Accesorios (orig. Gates) Chery Tiggo 7 Pro 1.5",
+    "precio": 29990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_827273-MLC88554551059_072025-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2840384416-correa-de-accesorios-orig-gates-chery-tiggo-7-pro-15-_JM",
+    "categoria": "MLC373343",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC3372531672",
+    "sku": "T33804LAA",
+    "titulo": "Correa De Accesorios (orig. Gates) Exeed Lx 1.5t Unlimited",
+    "precio": 32990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_624667-MLC99450028060_112025-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-3372531672-correa-de-accesorios-orig-gates-exeed-lx-15t-unlimited-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4749242442",
+    "sku": "T9217AA",
+    "titulo": "Correa De Accesorios (original Gates) Chery Tiggo 9 2.0t",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_857139-MLC123121530355_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749242442-correa-de-accesorios-original-gates-chery-tiggo-9-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -1569,6 +1581,18 @@
     "link": "https://articulo.mercadolibre.cl/MLC-3376354246-correa-de-accesorios-o-alternador-chery-tiggo-7-15-_JM",
     "categoria": "MLC373343",
     "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4749214724",
+    "sku": "T9217AA",
+    "titulo": "Correa De Accesorios Original Gates Jetour T1 2.0t / T2 2.0t",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_735196-MLC123119221185_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749214724-correa-de-accesorios-original-gates-jetour-t1-20t-t2-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -1832,7 +1856,7 @@
     "imagen": "https://http2.mlstatic.com/D_957081-MLC114500938851_072026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2059584355-eletrovalvula-o-valvula-canister-original-tiggo-2-pro-max-_JM",
     "categoria": "MLC431175",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -1928,7 +1952,7 @@
     "imagen": "https://http2.mlstatic.com/D_695485-MLC115261925764_082026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4397983456-filtro-aceite-caja-automatica-haval-jolion-15-h6-2da-gen-_JM",
     "categoria": "MLC161558",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -1939,8 +1963,8 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_602913-MLC110165773107_042026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1917300911-filtro-de-aceita-caja-aut-changan-cs35-plus-new-14-_JM",
-    "categoria": "MLC161558",
-    "stock": 1,
+    "categoria": "MLC458983",
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -1980,6 +2004,42 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4729841028",
+    "sku": "T8PMX24AA",
+    "titulo": "Filtro De Aceite Caja Automa. Dct Chery Tiggo 8 Pro Max 2.0t",
+    "precio": 69990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_948809-MLC120781331426_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4729841028-filtro-de-aceite-caja-automa-dct-chery-tiggo-8-pro-max-20t-_JM",
+    "categoria": "MLC458983",
+    "stock": 4,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4682191160",
+    "sku": "TGT33811AA",
+    "titulo": "Filtro De Aceite Caja Automática (cvt) Chery Grand Tiggo 2.0",
+    "precio": 69990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_658036-MLC119652817566_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4682191160-filtro-de-aceite-caja-automatica-cvt-chery-grand-tiggo-20-_JM",
+    "categoria": "MLC458794",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2237657909",
+    "sku": "T33811AA",
+    "titulo": "Filtro De Aceite Caja Automática (cvt) Chery Tiggo 3 New 1.5",
+    "precio": 69990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_839853-MLC116048742052_092026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2237657909-filtro-de-aceite-caja-automatica-cvt-chery-tiggo-3-new-15-_JM",
+    "categoria": "MLC161558",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
     "id": "MLC4452121870",
     "sku": "JS41604AA",
     "titulo": "Filtro De Aceite Caja Automatica (cvt) Jac Js4 1.5",
@@ -2004,6 +2064,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4749214004",
+    "sku": "SOPL01AA",
+    "titulo": "Filtro De Aceite Caja Automática Byd Song Plus 1.5t Híbrido",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_676385-MLC123117720177_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749214004-filtro-de-aceite-caja-automatica-byd-song-plus-15t-hibrido-_JM",
+    "categoria": "MLC458983",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
     "id": "MLC4042640376",
     "sku": "DAR155AA",
     "titulo": "Filtro De Aceite Caja Automatica Haval Dargo 2.0/ New H7 2.0",
@@ -2016,15 +2088,27 @@
     "condicion": "new"
   },
   {
-    "id": "MLC4510301138",
-    "sku": "GPP54AA",
-    "titulo": "Filtro De Aceite Carter Caja Aut Great Wall Poer 2.0 / Plus",
-    "precio": 249990,
+    "id": "MLC4729272758",
+    "sku": "VXL24AA",
+    "titulo": "Filtro De Aceite De Caja Automática Dct Exeed Vx 2.0t",
+    "precio": 69990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_814618-MLC118148983411_092026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-4510301138-filtro-de-aceite-carter-caja-aut-great-wall-poer-20-plus-_JM",
-    "categoria": "MLC161558",
-    "stock": 1,
+    "imagen": "https://http2.mlstatic.com/D_845289-MLC120782572968_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4729272758-filtro-de-aceite-de-caja-automatica-dct-exeed-vx-20t-_JM",
+    "categoria": "MLC458983",
+    "stock": 4,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4727762720",
+    "sku": "X90PL24AA",
+    "titulo": "Filtro De Aceite De Caja Automática Dct Jetour X90 Plus 2.0t",
+    "precio": 69990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_720894-MLC122515556029_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4727762720-filtro-de-aceite-de-caja-automatica-dct-jetour-x90-plus-20t-_JM",
+    "categoria": "MLC458983",
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -2096,6 +2180,18 @@
     "imagen": "https://http2.mlstatic.com/D_796743-MLC87457252065_072025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1641639913-filtro-de-aire-jmc-vigus-5-24-vigus-plus-24-original-_JM",
     "categoria": "MLC161557",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4729841988",
+    "sku": "JAEC061AA",
+    "titulo": "Filtro De Carbono Deposito Canister Jaecoo J7 1.6t / J5 1.5t Negro",
+    "precio": 39990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_826288-MLC120783863588_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4729841988-filtro-de-carbono-deposito-canister-jaecoo-j7-16t-j5-15t-negro-_JM",
+    "categoria": "MLC161556",
     "stock": 1,
     "condicion": "new"
   },
@@ -2232,30 +2328,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC1587218037",
-    "sku": "5214AA",
-    "titulo": "Flujómetro Chery Grand Tiggo 2.0 2015-2020",
-    "precio": 155990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_762681-MLC90050076759_082025-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-1587218037-flujometro-chery-grand-tiggo-20-2015-2020-_JM",
-    "categoria": "MLC412186",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC2885877844",
-    "sku": "29276AA",
-    "titulo": "Flujómetro Great Wall Wingle 7 2.0 4d20 Diésel 2019-2025",
-    "precio": 189990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_803324-MLC84355097743_052025-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-2885877844-flujometro-great-wall-wingle-7-20-4d20-diesel-2019-2025-_JM",
-    "categoria": "MLC412186",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
     "id": "MLC4296881556",
     "sku": "JX266AA",
     "titulo": "Flujometro Jac X200 2.0 / T6 2.0 / T8 2.0",
@@ -2273,7 +2345,7 @@
     "titulo": "Flujómetro O Sensor Maf Completo Jmc Vigus Work 2.5 2019-24",
     "precio": 139990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_989060-MLC82210298651_022025-O.jpg",
+    "imagen": "https://http2.mlstatic.com/D_978143-MLC123119210251_122026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2840299576-flujometro-o-sensor-maf-completo-jmc-vigus-work-25-2019-24-_JM",
     "categoria": "MLC412186",
     "stock": 1,
@@ -2360,7 +2432,7 @@
     "imagen": "https://http2.mlstatic.com/D_652340-MLC109858613489_032026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3819739162-goma-barra-estabilizadora-del-par-dfm-joyear-x3-sx5-sx6-_JM",
     "categoria": "MLC416687",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2384,7 +2456,7 @@
     "imagen": "https://http2.mlstatic.com/D_758294-MLC84600962337_052025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2890562322-gomas-barra-estabilizadora-delantera-par-maxus-g10-1920-_JM",
     "categoria": "MLC416687",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2468,7 +2540,7 @@
     "imagen": "https://http2.mlstatic.com/D_670166-MLC115639516098_092026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4443915108-juego-bujias-incandescentes-bosch-maxus-v80-euro-5-2015-26-_JM",
     "categoria": "MLC457306",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2480,7 +2552,7 @@
     "imagen": "https://http2.mlstatic.com/D_664774-MLC93078779194_092025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3180504818-juego-bujias-punta-de-iridium-ngk-exeed-lx-15t-_JM",
     "categoria": "MLC441075",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2604,18 +2676,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC2850476794",
-    "sku": "36011X01AA",
-    "titulo": "Juego De Taquies (16) Great Wall Hover 2.4 Y Haval H5 2.4",
-    "precio": 109990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_929820-MLC82760941607_022025-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-2850476794-juego-de-taquies-16-great-wall-hover-24-y-haval-h5-24-_JM",
-    "categoria": "MLC441062",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
     "id": "MLC3230636422",
     "sku": "Kit126AA",
     "titulo": "Juego De Taquies (16) Great Wall Wingle 6 2.4 Bencinera",
@@ -2649,6 +2709,18 @@
     "link": "https://articulo.mercadolibre.cl/MLC-2053547787-juntas-de-tapa-valvulas-jmc-vigus-5-vigus-plus-24-negro-_JM",
     "categoria": "MLC459337",
     "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2454282729",
+    "sku": "VGE6470AA",
+    "titulo": "Kit Correa De Accesorios (5 Pzas Gates) Jmc Vigus Work 2.5",
+    "precio": 189990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_714650-MLC120730149920_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2454282729-kit-correa-de-accesorios-5-pzas-gates-jmc-vigus-work-25-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2721,6 +2793,30 @@
     "link": "https://articulo.mercadolibre.cl/MLC-1641588105-kit-de-cazoletas-delanteras-par-chery-tiggo-8-pro-16-_JM",
     "categoria": "MLC161578",
     "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4749240866",
+    "sku": "TXL028AA",
+    "titulo": "Kit De Correa De Accesorios (original Gates) Exeed Txl 2.0t",
+    "precio": 144990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_771667-MLC123119968713_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749240866-kit-de-correa-de-accesorios-original-gates-exeed-txl-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4727761912",
+    "sku": "VXL028AA",
+    "titulo": "Kit De Correa De Accesorios (original Gates) Exeed Vx 2.0t",
+    "precio": 144990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_686212-MLC122513259485_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4727761912-kit-de-correa-de-accesorios-original-gates-exeed-vx-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -2991,7 +3087,7 @@
     "id": "MLC1578285921",
     "sku": "VG1022AA",
     "titulo": "Kit De Empaquetaduras Jmc Vigus 5 Y Vigus Plus 2.4",
-    "precio": 135990,
+    "precio": 129990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_671129-MLC112998650967_062026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1578285921-kit-de-empaquetaduras-jmc-vigus-5-y-vigus-plus-24-_JM",
@@ -3020,7 +3116,7 @@
     "imagen": "https://http2.mlstatic.com/D_877447-MLC113955336411_062026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3489949864-kit-de-filtro-mantencion-omoda-c7-16t-_JM",
     "categoria": "MLC377254",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -3164,7 +3260,7 @@
     "imagen": "https://http2.mlstatic.com/D_671562-MLC110792349193_042026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3901833414-kit-de-filtros-mantencion-changan-x7-plus-15t-2023-2026-_JM",
     "categoria": "MLC377254",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -3288,18 +3384,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC3433064660",
-    "sku": "Kit149AA",
-    "titulo": "Kit De Filtros (mantención) Dongfeng T5 Evo 1.5t",
-    "precio": 49990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_726415-MLC101582326041_122025-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-3433064660-kit-de-filtros-mantencion-dongfeng-t5-evo-15t-_JM",
-    "categoria": "MLC377254",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
     "id": "MLC3180465876",
     "sku": "Kit116AA",
     "titulo": "Kit De Filtros (mantencion) Exeed Lx 1.5t",
@@ -3348,6 +3432,30 @@
     "condicion": "new"
   },
   {
+    "id": "MLC2105005517",
+    "sku": "Kit229AA",
+    "titulo": "Kit De Filtros (mantención) Geely Gx3 Pro 1.5",
+    "precio": 44990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_670631-MLC115395295169_072026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2105005517-kit-de-filtros-mantencion-geely-gx3-pro-15-_JM",
+    "categoria": "MLC377254",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2453991767",
+    "sku": "Kit242AA",
+    "titulo": "Kit De Filtros (mantención) Geely Gx3 Pro 1.5 2018-2023",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_789785-MLC122508414111_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2453991767-kit-de-filtros-mantencion-geely-gx3-pro-15-2018-2023-_JM",
+    "categoria": "MLC377254",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2971909866",
     "sku": "Kit89AA",
     "titulo": "Kit De Filtros (mantencion) Gwm Haval H3 2.0 2010-2019",
@@ -3380,7 +3488,7 @@
     "imagen": "https://http2.mlstatic.com/D_741299-MLC111789788517_052026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3983900528-kit-de-filtros-mantencion-haval-jolion-15-jolion-pro-15-_JM",
     "categoria": "MLC377254",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -3672,6 +3780,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4729271614",
+    "sku": "Kit243AA",
+    "titulo": "Kit De Filtros (mantención) Mg One 1.5t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_807001-MLC120780482802_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4729271614-kit-de-filtros-mantencion-mg-one-15t-_JM",
+    "categoria": "MLC377254",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC1624777365",
     "sku": "Kit63AA",
     "titulo": "Kit De Filtros (mantencion) Mg Zs 1.5 Y Mg Zx 1.5",
@@ -3812,7 +3932,7 @@
     "imagen": "https://http2.mlstatic.com/D_707979-MLC113583703034_072026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-4212553362-kit-de-filtros-caja-automatica-cvt-chery-tiggo-2-pro-max-_JM",
     "categoria": "MLC458983",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -3836,7 +3956,7 @@
     "imagen": "https://http2.mlstatic.com/D_628259-MLC109241866696_042026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3843385300-kit-de-filtros-caja-automatica-cvt-chery-tiggo-7-pro-15t-_JM",
     "categoria": "MLC458983",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -3883,8 +4003,8 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_753140-MLC113571786428_072026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-4211500082-kit-de-filtros-caja-automatica-cvt-omoda-c5-15t-_JM",
-    "categoria": "MLC377254",
-    "stock": 5,
+    "categoria": "MLC458983",
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -3927,9 +4047,9 @@
     "id": "MLC1572695891",
     "sku": "kit3AA",
     "titulo": "Kit De Filtros Chery Tiggo 7 Pro 1.5 2018-2024",
-    "precio": 44990,
+    "precio": 39990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_923216-MLC90830252824_082025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_706904-MLC120775213846_112026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1572695891-kit-de-filtros-chery-tiggo-7-pro-15-2018-2024-_JM",
     "categoria": "MLC377254",
     "stock": 3,
@@ -4095,12 +4215,12 @@
     "id": "MLC1573114101",
     "sku": "kit8AA",
     "titulo": "Kit De Filtros Mantención Great Wall Wingle 7 2.0 Diésel.",
-    "precio": 69990,
+    "precio": 79990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_898546-MLC111547037621_052026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1573114101-kit-de-filtros-mantencion-great-wall-wingle-7-20-diesel-_JM",
     "categoria": "MLC377254",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -4244,7 +4364,7 @@
     "imagen": "https://http2.mlstatic.com/D_995634-MLC82747338149_022025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1580830769-kit-de-terminales-con-axiales-great-wall-poer-2019-2023-_JM",
     "categoria": "MLC425021",
-    "stock": 1,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -4292,7 +4412,7 @@
     "imagen": "https://http2.mlstatic.com/D_740843-MLC111715609604_062026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1573075189-kit-filtros-de-mantencion-jmc-vigus-plus-24-y-vigus-5-24-_JM",
     "categoria": "MLC377254",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -4328,7 +4448,7 @@
     "imagen": "https://http2.mlstatic.com/D_783836-MLC112008932854_062026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4073515946-kit-rodamiento-de-masa-delantera-par-wingle-5-4x4-201224-_JM",
     "categoria": "MLC373438",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -4661,7 +4781,7 @@
     "titulo": "Neblinero Trasero Central Gw All New Haval H6 3ra Generación",
     "precio": 49990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_995313-MLC83847211619_042025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_791706-MLC120806935866_112026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2874416452-neblinero-trasero-central-gw-all-new-haval-h6-3ra-generacion-_JM",
     "categoria": "MLC376383",
     "stock": 2,
@@ -4712,7 +4832,7 @@
     "imagen": "https://http2.mlstatic.com/D_961286-MLC95347286039_102025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3230597226-neblineros-delantero-par-changan-hunter-2020-2024-transparente-_JM",
     "categoria": "MLC433655",
-    "stock": 1,
+    "stock": 6,
     "condicion": "new"
   },
   {
@@ -4928,7 +5048,7 @@
     "imagen": "https://http2.mlstatic.com/D_721820-MLC100512129887_122025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1777592069-pastillas-de-freno-delanteras-ceramica-changan-cs35-plus-_JM",
     "categoria": "MLC22887",
-    "stock": 1,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -5035,6 +5155,18 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_649514-MLC116542099647_082026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1593223967-pastillas-de-freno-delanteras-changan-cs75-18-y-20-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2455752323",
+    "sku": "MAX131AA",
+    "titulo": "Pastillas De Freno Delanteras Dfm E-travel 2.9t / 3.0t",
+    "precio": 39990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_687175-MLC120781317138_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2455752323-pastillas-de-freno-delanteras-dfm-e-travel-29t-30t-_JM",
     "categoria": "MLC22887",
     "stock": 1,
     "condicion": "new"
@@ -5227,6 +5359,18 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_700846-MLC115350941981_072026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2842166232-pastillas-de-freno-delanteras-zna-rich-6-25df6-25-2020-24-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2454788613",
+    "sku": "JS5044AAPS",
+    "titulo": "Pastillas De Freno Traseras (f. Mano Eléctrico) Jac S5 2.0t",
+    "precio": 36990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_932713-MLC120781321884_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2454788613-pastillas-de-freno-traseras-f-mano-electrico-jac-s5-20t-_JM",
     "categoria": "MLC22887",
     "stock": 1,
     "condicion": "new"
@@ -5484,6 +5628,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4749240570",
+    "sku": "ETRA002AA",
+    "titulo": "Retén De Bujías Incandescentes (4) Dfm E-travel 2.9t / 3.0t",
+    "precio": 42990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_870143-MLC123118687379_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749240570-reten-de-bujias-incandescentes-4-dfm-e-travel-29t-30t-_JM",
+    "categoria": "MLC375065",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2351307837",
     "sku": "SUN27136AA",
     "titulo": "Reten De Masa Delantera (par) Para Jac Sunray",
@@ -5563,8 +5719,8 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_882415-MLC90446849535_082025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1675500003-reten-trasero-de-ciguenal-taiwan-jac-refine-28-2009-2016-_JM",
-    "categoria": "MLC373308",
-    "stock": 1,
+    "categoria": "MLC458874",
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -5688,6 +5844,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4715393686",
+    "sku": "JS66935AA",
+    "titulo": "Rodamiento De Cazoleta Delantera (par) Jac S3, Js3,grand S3",
+    "precio": 39990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_883911-MLC122196650093_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4715393686-rodamiento-de-cazoleta-delantera-par-jac-s3-js3grand-s3-_JM",
+    "categoria": "MLC161578",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC1579583739",
     "sku": "kit18AA",
     "titulo": "Rodamiento De Masa Delantera (kit) Jac X200 2.0 Diesel",
@@ -5696,7 +5864,7 @@
     "imagen": "https://http2.mlstatic.com/D_922191-MLC88807620296_082025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1579583739-rodamiento-de-masa-delantera-kit-jac-x200-20-diesel-_JM",
     "categoria": "MLC373438",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -5840,7 +6008,7 @@
     "imagen": "https://http2.mlstatic.com/D_856468-MLC89296123408_082025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3018823044-rodamiento-de-masa-delantera-par-exeed-lx-15t-2022-2024-_JM",
     "categoria": "MLC373438",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -5852,7 +6020,7 @@
     "imagen": "https://http2.mlstatic.com/D_750939-MLC88631369120_072025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2999330110-rodamiento-de-masa-delantera-par-geely-emgrand-ec7-sl-18-_JM",
     "categoria": "MLC373438",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -5912,7 +6080,7 @@
     "imagen": "https://http2.mlstatic.com/D_940702-MLC111883793482_062026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2978929310-rodamiento-de-masa-delantera-par-jmc-vigus-work-25-4x24-_JM",
     "categoria": "MLC373438",
-    "stock": 1,
+    "stock": 6,
     "condicion": "new"
   },
   {
@@ -5972,7 +6140,7 @@
     "imagen": "https://http2.mlstatic.com/D_730755-MLC118222740074_102026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2355695859-rodamientos-de-masa-delantera-kit-great-wall-wingle-7-4x4-_JM",
     "categoria": "MLC373438",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -6012,18 +6180,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC1602368385",
-    "sku": "TOU104AA",
-    "titulo": "Rotula De Bandeja (unidad) Jmc Touring 2.8",
-    "precio": 55990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_720227-MLC84008085347_042025-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-1602368385-rotula-de-bandeja-unidad-jmc-touring-28-_JM",
-    "categoria": "MLC425018",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
     "id": "MLC1666721965",
     "sku": "JS3060AA",
     "titulo": "Rotula De Bandeja Delantera (par) Jac S3 Y Js3 1.6 2020-2024",
@@ -6044,7 +6200,7 @@
     "imagen": "https://http2.mlstatic.com/D_915174-MLC87981001105_072025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2973451786-rotula-inferior-par-original-gmw-hoverhaval-h5-y-haval-h3-_JM",
     "categoria": "MLC425018",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6056,7 +6212,7 @@
     "imagen": "https://http2.mlstatic.com/D_983364-MLC108436925453_032026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3738005526-rotula-superior-par-jmc-vigus-work-25-2019-2024-4x24x4-_JM",
     "categoria": "MLC458085",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6163,18 +6319,6 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_806128-MLC114318543008_082026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-4296989156-sensor-abs-delantero-derecho-jaecoo-7-j7-16t-_JM",
-    "categoria": "MLC161543",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC2894881428",
-    "sku": "VGP3092AA",
-    "titulo": "Sensor Abs Delantero Derecho Jmc Vigus Plus/vigus 5 2.4",
-    "precio": 49990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_738580-MLC111395924424_052026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-2894881428-sensor-abs-delantero-derecho-jmc-vigus-plusvigus-5-24-_JM",
     "categoria": "MLC161543",
     "stock": 1,
     "condicion": "new"
@@ -6440,6 +6584,18 @@
     "imagen": "https://http2.mlstatic.com/D_896171-MLC109241062970_042026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3843322570-sensor-de-posicion-de-ciguenal-jmc-carrying-35-toneladas-_JM",
     "categoria": "MLC161575",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4749240382",
+    "sku": "ETRA001AA",
+    "titulo": "Sensor De Posición De Eje De Levas Dfm E-travel 2.9t / 3.0t",
+    "precio": 40990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_896105-MLC123118476195_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749240382-sensor-de-posicion-de-eje-de-levas-dfm-e-travel-29t-30t-_JM",
+    "categoria": "MLC161577",
     "stock": 1,
     "condicion": "new"
   },
@@ -6660,18 +6816,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC4510301698",
-    "sku": "T80008AA",
-    "titulo": "Sensor De Temperatura De Gases Egt (1.ero) Jac T6 2.0 / T8",
-    "precio": 89990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_850068-MLC118138516197_092026-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-4510301698-sensor-de-temperatura-de-gases-egt-1ero-jac-t6-20-t8-_JM",
-    "categoria": "MLC459382",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
     "id": "MLC2267455291",
     "sku": "T80133AA",
     "titulo": "Sensor De Temperatura De Gases Egt (2do) Jac T6 2.0 / T8 2.0",
@@ -6692,7 +6836,7 @@
     "imagen": "https://http2.mlstatic.com/D_877337-MLC83182601051_032025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1588710381-sensor-de-temperatura-jmc-grand-avenue-23-bosch-_JM",
     "categoria": "MLC161668",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6716,6 +6860,18 @@
     "imagen": "https://http2.mlstatic.com/D_863179-MLC118700985621_102026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2859775762-sensor-de-temperatura-original-jmc-vigus-work-25-2019-2024-_JM",
     "categoria": "MLC161668",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4749215662",
+    "sku": "MAXT681AA",
+    "titulo": "Sensor Maf Flujómetro Original Saic Maxus G10/v90/deliver 9",
+    "precio": 59990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_631708-MLC121311366138_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4749215662-sensor-maf-flujometro-original-saic-maxus-g10v90deliver-9-_JM",
+    "categoria": "MLC412186",
     "stock": 1,
     "condicion": "new"
   },
@@ -6771,7 +6927,7 @@
     "id": "MLC1588401943",
     "sku": "XUVB02AA",
     "titulo": "Sensor Map Mahindra Xuv500 2.2 Bencinera 2019-2024",
-    "precio": 56990,
+    "precio": 59990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_863243-MLC83159533277_032025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1588401943-sensor-map-mahindra-xuv500-22-bencinera-2019-2024-_JM",
@@ -6896,7 +7052,7 @@
     "imagen": "https://http2.mlstatic.com/D_839514-MLC95811404870_102025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1733184169-sensor-posicion-eje-de-leva-changan-cs55-15-2018-2024-_JM",
     "categoria": "MLC161577",
-    "stock": 3,
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -6929,10 +7085,10 @@
     "titulo": "Sensor Posición Eje De Leva Maxus C35 2.0 Diésel (original)",
     "precio": 42990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_871496-MLC82243176096_022025-O.jpg",
+    "imagen": "https://http2.mlstatic.com/D_999003-MLC123047835877_122026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2846771842-sensor-posicion-eje-de-leva-maxus-c35-20-diesel-original-_JM",
     "categoria": "MLC161577",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -7068,6 +7224,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4093506662",
+    "sku": "JY082AA",
+    "titulo": "Soporte De Motor Trasero Dfm Joyear X3 / S500 / S50",
+    "precio": 45990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_889044-MLC113460722943_062026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4093506662-soporte-de-motor-trasero-dfm-joyear-x3-s500-s50-_JM",
+    "categoria": "MLC373315",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC1713999237",
     "sku": "T3P060AA",
     "titulo": "Switch O Bulbo De Freno Chery Tiggo 3 New 1.5/ 3 Pro 1.5",
@@ -7100,7 +7268,7 @@
     "imagen": "https://http2.mlstatic.com/D_820710-MLC93872404430_102025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1713870009-switch-o-bulbo-de-freno-maxus-v80-25-maxus-g10-19-_JM",
     "categoria": "MLC373137",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -7364,7 +7532,7 @@
     "imagen": "https://http2.mlstatic.com/D_820172-MLC82088391502_022025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1575211767-taquies-hidraulicos-juego-16-changan-hunter-19-_JM",
     "categoria": "MLC441062",
-    "stock": 23,
+    "stock": 21,
     "condicion": "new"
   },
   {
@@ -7484,7 +7652,7 @@
     "imagen": "https://http2.mlstatic.com/D_962385-MLC84633318594_052025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2896875344-taquies-hidraulicos-juego-16-maxus-c35-20-diesel-_JM",
     "categoria": "MLC441062",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -7556,7 +7724,7 @@
     "imagen": "https://http2.mlstatic.com/D_635745-MLC106538744208_022026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1585327549-terminal-axial-par-16mm-maxus-v80-25-2013-2022-_JM",
     "categoria": "MLC425021",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -7704,6 +7872,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC1632459509",
+    "sku": "232XAA",
+    "titulo": "Valvula Egr Jmc Carrying 2.8 Euro 4 2009-2014",
+    "precio": 95990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_881502-MLC86600764835_062025-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-1632459509-valvula-egr-jmc-carrying-28-euro-4-2009-2014-_JM",
+    "categoria": "MLC161569",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2840179362",
     "sku": "VG3057AA",
     "titulo": "Valvula Egr Jmc Vigus Work 2.5 2019-2024",
@@ -7724,6 +7904,18 @@
     "imagen": "https://http2.mlstatic.com/D_801409-MLC90657255503_082025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2986732428-valvula-iac-o-sensor-rallenti-zna-rich-24-bencinera-2012-16-_JM",
     "categoria": "MLC441058",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2454059805",
+    "sku": "DF56014AA",
+    "titulo": "Válvula O Módulo De Vacío Vacuum (turbo) Dfsk 580 1.5t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_827871-MLC122515561081_112026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2454059805-valvula-o-modulo-de-vacio-vacuum-turbo-dfsk-580-15t-_JM",
+    "categoria": "MLC277922",
     "stock": 1,
     "condicion": "new"
   },
@@ -7844,7 +8036,7 @@
     "imagen": "https://http2.mlstatic.com/D_727150-MLC89923169483_082025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1641613939-valvula-pcv-o-tapa-pcv-jmc-carrying-28t-isuzu-2011-2023-_JM",
     "categoria": "MLC178771",
-    "stock": 1,
+    "stock": 4,
     "condicion": "new"
   },
   {
@@ -7980,6 +8172,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4296987724",
+    "sku": "DAS2001AA",
+    "titulo": "Valvula Vvt O Valvula Control Aceite Jetour Dashing 1.5/1.6t",
+    "precio": 44990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_754429-MLC115658353837_082026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4296987724-valvula-vvt-o-valvula-control-aceite-jetour-dashing-1516t-_JM",
+    "categoria": "MLC458821",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
     "id": "MLC4304641644",
     "sku": "TIGG2001AA",
     "titulo": "Valvula Vvt O Valvula De Control Aceite Chery Tiggo 2 1.5",
@@ -7989,18 +8193,6 @@
     "link": "https://articulo.mercadolibre.cl/MLC-4304641644-valvula-vvt-o-valvula-de-control-aceite-chery-tiggo-2-15-_JM",
     "categoria": "MLC458821",
     "stock": 2,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC4296987724",
-    "sku": "DAS2001AA",
-    "titulo": "Valvula Vvt O Valvula De Control Aceite Jetour Dashing 1.5t",
-    "precio": 44990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_754429-MLC115658353837_082026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-4296987724-valvula-vvt-o-valvula-de-control-aceite-jetour-dashing-15t-_JM",
-    "categoria": "MLC458821",
-    "stock": 1,
     "condicion": "new"
   },
   {
