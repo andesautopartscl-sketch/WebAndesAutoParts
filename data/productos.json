@@ -920,7 +920,7 @@
     "imagen": "https://http2.mlstatic.com/D_848457-MLC117738243918_102026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2305870979-bujias-ngk-punta-de-iridium-juego-jetour-dashing-15-y-16-_JM",
     "categoria": "MLC441075",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -1125,6 +1125,18 @@
     "link": "https://articulo.mercadolibre.cl/MLC-2481403717-bujias-punta-de-iridium-ngk-juego-dfm-forthing-t5-evo-15t-_JM",
     "categoria": "MLC441075",
     "stock": 4,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4775572924",
+    "sku": "T3311AA",
+    "titulo": "Bujías Punta De Iridium Ngk (juego) Dfsk Suv 500 1.5",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_694562-MLC123627666013_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775572924-bujias-punta-de-iridium-ngk-juego-dfsk-suv-500-15-_JM",
+    "categoria": "MLC441075",
+    "stock": 5,
     "condicion": "new"
   },
   {
@@ -1440,6 +1452,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4775508884",
+    "sku": "JS41603AA",
+    "titulo": "Correa De Accesorios (elastica) Para Jac Js2 1.5",
+    "precio": 30990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_661751-MLC121796781696_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775508884-correa-de-accesorios-elastica-para-jac-js2-15-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2481328409",
     "sku": "GS3013AA",
     "titulo": "Correa De Accesorios (gates) Gac Gs3 1.5t / Power 1.5t",
@@ -1484,7 +1508,7 @@
     "imagen": "https://http2.mlstatic.com/D_827273-MLC88554551059_072025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2840384416-correa-de-accesorios-orig-gates-chery-tiggo-7-pro-15-_JM",
     "categoria": "MLC373343",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -1497,6 +1521,18 @@
     "link": "https://articulo.mercadolibre.cl/MLC-3372531672-correa-de-accesorios-orig-gates-exeed-lx-15t-unlimited-_JM",
     "categoria": "MLC373343",
     "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2494728665",
+    "sku": "DASH107AA",
+    "titulo": "Correa De Accesorios (original Gates) Chery Tiggo 8 Pro 1.6t",
+    "precio": 32990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_756078-MLC121799051686_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2494728665-correa-de-accesorios-original-gates-chery-tiggo-8-pro-16t-_JM",
+    "categoria": "MLC373343",
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -1519,6 +1555,18 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_630491-MLC123342697723_122026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2481368543-correa-de-accesorios-original-gates-exeed-vx-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4775470758",
+    "sku": "T9217AA",
+    "titulo": "Correa De Accesorios (original Gates) Jetour X90 Plus 2.0t",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_847884-MLC123628268421_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775470758-correa-de-accesorios-original-gates-jetour-x90-plus-20t-_JM",
     "categoria": "MLC373343",
     "stock": 2,
     "condicion": "new"
@@ -1640,6 +1688,18 @@
     "imagen": "https://http2.mlstatic.com/D_735196-MLC123119221185_122026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4749214724-correa-de-accesorios-original-gates-jetour-t1-20t-t2-20t-_JM",
     "categoria": "MLC373343",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4676650872",
+    "sku": "G05P204AA",
+    "titulo": "Correa De Accesorios Para Swm G05 / G05 Pro 2.0",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_892064-MLC121232875707_112026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4676650872-correa-de-accesorios-para-swm-g05-g05-pro-20-_JM",
+    "categoria": "MLC457568",
     "stock": 2,
     "condicion": "new"
   },
@@ -2232,6 +2292,30 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4775481390",
+    "sku": "GPP54AA",
+    "titulo": "Filtro De Caja Automática Con Cárter Chery Himla 2.3t",
+    "precio": 249990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_997180-MLC121794875348_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775481390-filtro-de-caja-automatica-con-carter-chery-himla-23t-_JM",
+    "categoria": "MLC458983",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2494730939",
+    "sku": "T385061AA",
+    "titulo": "Filtro De Carbono Deposito Canister Chery Tiggo 3 New 1.5 Negro",
+    "precio": 39990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_975152-MLC123634077423_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2494730939-filtro-de-carbono-deposito-canister-chery-tiggo-3-new-15-negro-_JM",
+    "categoria": "MLC161556",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC4729841988",
     "sku": "JAEC061AA",
     "titulo": "Filtro De Carbono Deposito Canister Jaecoo J7 1.6t / J5 1.5t Negro",
@@ -2239,6 +2323,18 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_826288-MLC120783863588_112026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4729841988-filtro-de-carbono-deposito-canister-jaecoo-j7-16t-j5-15t-negro-_JM",
+    "categoria": "MLC161556",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2494729027",
+    "sku": "OMC5061AA",
+    "titulo": "Filtro De Carbono Deposito Canister Omoda C5 1.5 / 1.6 Negro",
+    "precio": 39990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_802407-MLC121799172434_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2494729027-filtro-de-carbono-deposito-canister-omoda-c5-15-16-negro-_JM",
     "categoria": "MLC161556",
     "stock": 1,
     "condicion": "new"
@@ -2796,10 +2892,82 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4776641744",
+    "sku": "DASH110AA",
+    "titulo": "Kit Correa De Accesorios (ori. Gates) Chery Tiggo 8 Pro 1.6t",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_837765-MLC123637383179_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776641744-kit-correa-de-accesorios-ori-gates-chery-tiggo-8-pro-16t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2494704407",
+    "sku": "T8PM028AA",
+    "titulo": "Kit Correa De Accesorios (orig. Gates) Chery Tiggo 8 Pro Max",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_890426-MLC121801137094_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-2494704407-kit-correa-de-accesorios-orig-gates-chery-tiggo-8-pro-max-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4776630694",
+    "sku": "X9P028AA",
+    "titulo": "Kit Correa De Accesorios (orig. Gates) Jetour X90 Plus 2.0t",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_864033-MLC123638307487_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776630694-kit-correa-de-accesorios-orig-gates-jetour-x90-plus-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4775509224",
+    "sku": "T9028AA",
+    "titulo": "Kit Correa De Accesorios (original Gates) Chery Tiggo 9 2.0t",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_946829-MLC123628591001_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775509224-kit-correa-de-accesorios-original-gates-chery-tiggo-9-20t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4776605770",
+    "sku": "JJ7028AA",
+    "titulo": "Kit Correa De Accesorios (original Gates) Jaecoo J7 1.6t",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_677071-MLC123637926353_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776605770-kit-correa-de-accesorios-original-gates-jaecoo-j7-16t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4775507114",
+    "sku": "DASH110AA",
+    "titulo": "Kit Correa De Accesorios (original Gates) Omoda C7 1.6t",
+    "precio": 149990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_747192-MLC121794724352_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775507114-kit-correa-de-accesorios-original-gates-omoda-c7-16t-_JM",
+    "categoria": "MLC373343",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2213144263",
     "sku": "Kit236AA",
     "titulo": "Kit Correa De Accesorios Chery Tiggo 8 1.5t",
-    "precio": 79990,
+    "precio": 109990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_902965-MLC117077875189_092026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2213144263-kit-correa-de-accesorios-chery-tiggo-8-15t-_JM",
@@ -2823,19 +2991,19 @@
     "id": "MLC2213131135",
     "sku": "Kit235AA",
     "titulo": "Kit Correa De Accesorios Jetour Dashing 1.5t",
-    "precio": 94990,
+    "precio": 109990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_830183-MLC115632129806_092026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2213131135-kit-correa-de-accesorios-jetour-dashing-15t-_JM",
     "categoria": "MLC373343",
-    "stock": 1,
+    "stock": 2,
     "condicion": "new"
   },
   {
     "id": "MLC1968295123",
     "sku": "Kit203AA",
     "titulo": "Kit Correa De Accesorios Jetour X70 1.5 / New X70 1.5",
-    "precio": 94990,
+    "precio": 109990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_626270-MLC111952671253_052026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1968295123-kit-correa-de-accesorios-jetour-x70-15-new-x70-15-_JM",
@@ -3560,7 +3728,7 @@
     "imagen": "https://http2.mlstatic.com/D_625233-MLC89160312584_082025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2919282398-kit-de-filtros-mantencion-gwm-haval-jolion-15t-2020-2024-_JM",
     "categoria": "MLC377254",
-    "stock": 1,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -4028,7 +4196,7 @@
     "imagen": "https://http2.mlstatic.com/D_707979-MLC113583703034_072026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-4212553362-kit-de-filtros-caja-automatica-cvt-chery-tiggo-2-pro-max-_JM",
     "categoria": "MLC458983",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -5160,6 +5328,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4775481818",
+    "sku": "TP710106AA",
+    "titulo": "Pastillas De Freno Delanteras (americanas) Dfsk Suv 500 1.5",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_661890-MLC121794732342_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775481818-pastillas-de-freno-delanteras-americanas-dfsk-suv-500-15-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC1853415433",
     "sku": "DX5P3302AA",
     "titulo": "Pastillas De Freno Delanteras (americanas) Kyc X5 Plus 1.8",
@@ -5532,6 +5712,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4776645212",
+    "sku": "JS5044AA",
+    "titulo": "Pastillas De Freno Traseras (americana) Changan Cs75 Old 2.0",
+    "precio": 34990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_709925-MLC123637929335_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776645212-pastillas-de-freno-traseras-americana-changan-cs75-old-20-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC2454788613",
     "sku": "JS5044AAPS",
     "titulo": "Pastillas De Freno Traseras (f. Mano Eléctrico) Jac S5 2.0t",
@@ -5601,6 +5793,30 @@
     "link": "https://articulo.mercadolibre.cl/MLC-1731238019-pastillas-de-freno-traseras-chery-tiggo-7-15-2017-2024-_JM",
     "categoria": "MLC22887",
     "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4775483860",
+    "sku": "COO53AA",
+    "titulo": "Pastillas De Freno Traseras Dongfeng Sx5 2.0",
+    "precio": 32990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_746330-MLC121796731432_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775483860-pastillas-de-freno-traseras-dongfeng-sx5-20-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC2494736403",
+    "sku": "COO53AA",
+    "titulo": "Pastillas De Freno Traseras Geely Coolray 1.5t",
+    "precio": 30990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_660069-MLC121803509230_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-2494736403-pastillas-de-freno-traseras-geely-coolray-15t-_JM",
+    "categoria": "MLC22887",
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6152,7 +6368,7 @@
     "imagen": "https://http2.mlstatic.com/D_685565-MLC89295959722_082025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3018822566-rodamiento-de-masa-delantera-par-chery-tiggo-8-y-8-pro-max-_JM",
     "categoria": "MLC373438",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6315,12 +6531,12 @@
     "id": "MLC2355695859",
     "sku": "Kit238AA",
     "titulo": "Rodamientos De Masa Delantera  (kit) Great Wall Wingle 7 4x4",
-    "precio": 59990,
+    "precio": 69990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_730755-MLC118222740074_102026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2355695859-rodamientos-de-masa-delantera-kit-great-wall-wingle-7-4x4-_JM",
     "categoria": "MLC373438",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6780,6 +6996,18 @@
     "condicion": "new"
   },
   {
+    "id": "MLC4775573210",
+    "sku": "HIM05AA",
+    "titulo": "Sensor De Posición De Eje De Levas Chery Himla 2.3t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_691719-MLC123626984999_122026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4775573210-sensor-de-posicion-de-eje-de-levas-chery-himla-23t-_JM",
+    "categoria": "MLC161577",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
     "id": "MLC4749240382",
     "sku": "ETRA001AA",
     "titulo": "Sensor De Posición De Eje De Levas Dfm E-travel 2.9t / 3.0t",
@@ -6787,6 +7015,30 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_896105-MLC123118476195_122026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4749240382-sensor-de-posicion-de-eje-de-levas-dfm-e-travel-29t-30t-_JM",
+    "categoria": "MLC161577",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4776594040",
+    "sku": "DD105AA",
+    "titulo": "Sensor De Posición De Eje De Levas Dfsk D1 2.3t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_646745-MLC121805582534_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776594040-sensor-de-posicion-de-eje-de-levas-dfsk-d1-23t-_JM",
+    "categoria": "MLC161577",
+    "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4776594426",
+    "sku": "ZXG05AA",
+    "titulo": "Sensor De Posición De Eje De Levas Zx Grandlion 2.3t",
+    "precio": 49990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_925344-MLC123639326443_122026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4776594426-sensor-de-posicion-de-eje-de-levas-zx-grandlion-23t-_JM",
     "categoria": "MLC161577",
     "stock": 1,
     "condicion": "new"
@@ -7004,6 +7256,18 @@
     "imagen": "https://http2.mlstatic.com/D_940396-MLC87071156707_072025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1636312749-sensor-de-temperatura-chery-tiggo-2-15-2-pro-y-pro-max-15-_JM",
     "categoria": "MLC161668",
+    "stock": 2,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4510301698",
+    "sku": "T80008AA",
+    "titulo": "Sensor De Temperatura De Gases Egt (1.ero) Jac T6 2.0 / T8",
+    "precio": 89990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_850068-MLC118138516197_092026-O.jpg",
+    "link": "https://articulo.mercadolibre.cl/MLC-4510301698-sensor-de-temperatura-de-gases-egt-1ero-jac-t6-20-t8-_JM",
+    "categoria": "MLC459382",
     "stock": 2,
     "condicion": "new"
   },
@@ -7244,7 +7508,7 @@
     "imagen": "https://http2.mlstatic.com/D_839514-MLC95811404870_102025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1733184169-sensor-posicion-eje-de-leva-changan-cs55-15-2018-2024-_JM",
     "categoria": "MLC161577",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -7401,6 +7665,18 @@
     "link": "https://articulo.mercadolibre.cl/MLC-4296998964-sensor-temperatura-intercooler-jmc-gran-avenue-vigus-pro-_JM",
     "categoria": "MLC161675",
     "stock": 1,
+    "condicion": "new"
+  },
+  {
+    "id": "MLC4093506662",
+    "sku": "JY082AA",
+    "titulo": "Soporte De Motor Trasero Dfm Joyear X3 / S500 / S50",
+    "precio": 45990,
+    "moneda": "CLP",
+    "imagen": "https://http2.mlstatic.com/D_889044-MLC113460722943_062026-O.webp",
+    "link": "https://articulo.mercadolibre.cl/MLC-4093506662-soporte-de-motor-trasero-dfm-joyear-x3-s500-s50-_JM",
+    "categoria": "MLC373315",
+    "stock": 2,
     "condicion": "new"
   },
   {
