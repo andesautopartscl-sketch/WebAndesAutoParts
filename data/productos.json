@@ -704,7 +704,7 @@
     "imagen": "https://http2.mlstatic.com/D_817840-MLC107186506459_022026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2930285394-bieletas-delanteras-par-maxus-v80-25-2013-2023-_JM",
     "categoria": "MLC179512",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -1292,7 +1292,7 @@
     "imagen": "https://http2.mlstatic.com/D_721250-MLC95630028932_102025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1731173211-cazoleta-delantera-con-rodamiento-par-jac-s2-15js2-15-_JM",
     "categoria": "MLC161578",
-    "stock": 4,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -1304,7 +1304,7 @@
     "imagen": "https://http2.mlstatic.com/D_812676-MLC110746422446_052026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-3979104290-cazoleta-delantera-con-rodamiento-par-jac-s3js3-grand-s3-_JM",
     "categoria": "MLC161578",
-    "stock": 1,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -2472,18 +2472,6 @@
     "condicion": "new"
   },
   {
-    "id": "MLC4296881556",
-    "sku": "JX266AA",
-    "titulo": "Flujometro Jac X200 2.0 / T6 2.0 / T8 2.0",
-    "precio": 94990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_756799-MLC115657590151_082026-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-4296881556-flujometro-jac-x200-20-t6-20-t8-20-_JM",
-    "categoria": "MLC412186",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
     "id": "MLC2840299576",
     "sku": "VGP011113AA",
     "titulo": "Flujómetro O Sensor Maf Completo Jmc Vigus Work 2.5 2019-24",
@@ -3137,10 +3125,10 @@
     "titulo": "Kit De Distribucion (gates) Zx Terralord 2.5 Diésel",
     "precio": 185990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_734613-MLC89192627348_082025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_891018-MLC123772335491_122026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2852457364-kit-de-distribucion-gates-zx-terralord-25-diesel-_JM",
     "categoria": "MLC161650",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -3236,7 +3224,7 @@
     "imagen": "https://http2.mlstatic.com/D_912247-MLC113732566220_072026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2848989520-kit-de-distribucion-jmc-touring-28-diesel-_JM",
     "categoria": "MLC161650",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -4136,7 +4124,7 @@
     "imagen": "https://http2.mlstatic.com/D_721315-MLC114015508353_072026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2966251998-kit-de-filtros-mantencion-zx-terralord-25t-_JM",
     "categoria": "MLC377254",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -4196,7 +4184,7 @@
     "imagen": "https://http2.mlstatic.com/D_707979-MLC113583703034_072026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-4212553362-kit-de-filtros-caja-automatica-cvt-chery-tiggo-2-pro-max-_JM",
     "categoria": "MLC458983",
-    "stock": 2,
+    "stock": 6,
     "condicion": "new"
   },
   {
@@ -4712,7 +4700,7 @@
     "imagen": "https://http2.mlstatic.com/D_783836-MLC112008932854_062026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4073515946-kit-rodamiento-de-masa-delantera-par-wingle-5-4x4-201224-_JM",
     "categoria": "MLC373438",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -6101,7 +6089,7 @@
     "titulo": "Reten Delantero De Cigüeñal Jmc Vigus Plus 2.4 2019-2024",
     "precio": 40990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_764410-MLC89012379392_082025-O.jpg",
+    "imagen": "https://http2.mlstatic.com/D_651456-MLC121934196412_122026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2849002502-reten-delantero-de-ciguenal-jmc-vigus-plus-24-2019-2024-_JM",
     "categoria": "MLC373308",
     "stock": 3,
@@ -6149,9 +6137,9 @@
     "titulo": "Reten Trasero De Cigüeñal Jmc Vigus Plus 2.4 / Vigus 5 2.4",
     "precio": 69990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_990119-MLC83714270214_042025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_713485-MLC123772336849_122026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2878416602-reten-trasero-de-ciguenal-jmc-vigus-plus-24-vigus-5-24-_JM",
-    "categoria": "MLC373308",
+    "categoria": "MLC458874",
     "stock": 3,
     "condicion": "new"
   },
