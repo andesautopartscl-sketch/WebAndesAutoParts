@@ -1484,7 +1484,7 @@
     "imagen": "https://http2.mlstatic.com/D_848142-MLC101277936939_122025-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2878493800-correa-de-accesorios-larga-jmc-vigus-plus-24-vigus-5-24-_JM",
     "categoria": "MLC373343",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -1508,7 +1508,7 @@
     "imagen": "https://http2.mlstatic.com/D_827273-MLC88554551059_072025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2840384416-correa-de-accesorios-orig-gates-chery-tiggo-7-pro-15-_JM",
     "categoria": "MLC373343",
-    "stock": 1,
+    "stock": 3,
     "condicion": "new"
   },
   {
@@ -2144,7 +2144,7 @@
     "imagen": "https://http2.mlstatic.com/D_824804-MLC117255569679_092026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4452121870-filtro-de-aceite-caja-automatica-cvt-jac-js4-15-_JM",
     "categoria": "MLC161558",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -2396,7 +2396,7 @@
     "imagen": "https://http2.mlstatic.com/D_759271-MLC91287125199_082025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1684953885-filtro-de-petroleo-original-jmc-grand-avenue-23t-_JM",
     "categoria": "MLC441052",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -2515,18 +2515,6 @@
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_742521-MLC120967680287_112026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4042627670-foco-trasero-derecho-copiloto-foton-g7-20-g9-derechopasajero-rojo-_JM",
-    "categoria": "MLC161713",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC1573165979",
-    "sku": "VG4018AA",
-    "titulo": "Foco Trasero Derecho Jmc Vigus Plus 2021-2024  Vigus Pro 2.0 Derecho/pasajero Rojo",
-    "precio": 85990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_965867-MLC110595665140_052026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-1573165979-foco-trasero-derecho-jmc-vigus-plus-2021-2024-vigus-pro-20-derechopasajero-rojo-_JM",
     "categoria": "MLC161713",
     "stock": 1,
     "condicion": "new"
@@ -3615,7 +3603,7 @@
     "id": "MLC2016100293",
     "sku": "Kit219AA",
     "titulo": "Kit De Filtros (mantencion) Dfsk D1 2.3t",
-    "precio": 49990,
+    "precio": 54990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_841286-MLC113624740023_062026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2016100293-kit-de-filtros-mantencion-dfsk-d1-23t-_JM",
@@ -4052,7 +4040,7 @@
     "imagen": "https://http2.mlstatic.com/D_864217-MLC88184052883_072025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2978902636-kit-de-filtros-mantencion-omoda-c5-15-turbo-_JM",
     "categoria": "MLC377254",
-    "stock": 4,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -4070,11 +4058,11 @@
   {
     "id": "MLC2414197789",
     "sku": "Kit241AA",
-    "titulo": "Kit De Filtros (mantencion) Para Jetour T1 2.0t",
+    "titulo": "Kit De Filtros (mantención) Para Jetour T1 2.0t / 1.5t",
     "precio": 49990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_634975-MLC121817968135_112026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-2414197789-kit-de-filtros-mantencion-para-jetour-t1-20t-_JM",
+    "link": "https://articulo.mercadolibre.cl/MLC-2414197789-kit-de-filtros-mantencion-para-jetour-t1-20t-15t-_JM",
     "categoria": "MLC377254",
     "stock": 1,
     "condicion": "new"
@@ -4220,7 +4208,7 @@
     "imagen": "https://http2.mlstatic.com/D_614074-MLC116765077057_082026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-2196895699-kit-de-filtros-caja-automatica-cvt-exeed-lx-15t-_JM",
     "categoria": "MLC377254",
-    "stock": 3,
+    "stock": 2,
     "condicion": "new"
   },
   {
@@ -4461,18 +4449,6 @@
     "link": "https://articulo.mercadolibre.cl/MLC-1587373447-kit-de-filtros-mantencion-chery-tiggo-2-pro-max-15-2024-25-_JM",
     "categoria": "MLC377254",
     "stock": 2,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC1573114101",
-    "sku": "kit8AA",
-    "titulo": "Kit De Filtros Mantención Great Wall Wingle 7 2.0 Diésel.",
-    "precio": 79990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_898546-MLC111547037621_052026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-1573114101-kit-de-filtros-mantencion-great-wall-wingle-7-20-diesel-_JM",
-    "categoria": "MLC377254",
-    "stock": 1,
     "condicion": "new"
   },
   {
@@ -5360,7 +5336,7 @@
     "imagen": "https://http2.mlstatic.com/D_721820-MLC100512129887_122025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1777592069-pastillas-de-freno-delanteras-ceramica-changan-cs35-plus-_JM",
     "categoria": "MLC22887",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -5768,7 +5744,7 @@
     "imagen": "https://http2.mlstatic.com/D_897864-MLC116542392163_082026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-3254198202-pastillas-de-freno-traseras-chery-tiggo-3-new-15-3-pro-15-_JM",
     "categoria": "MLC22887",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -6291,7 +6267,7 @@
     "id": "MLC1785465629",
     "sku": "ALV049AA",
     "titulo": "Rodamiento De Masa Delantera (par) Changan Alsvin 2019-2025",
-    "precio": 39990,
+    "precio": 44990,
     "moneda": "CLP",
     "imagen": "https://http2.mlstatic.com/D_617143-MLC100782551166_122025-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-1785465629-rodamiento-de-masa-delantera-par-changan-alsvin-2019-2025-_JM",
@@ -7040,7 +7016,7 @@
     "imagen": "https://http2.mlstatic.com/D_835959-MLC115657230165_082026-O.jpg",
     "link": "https://articulo.mercadolibre.cl/MLC-4296881260-sensor-de-posicion-eje-de-levas-admesc-changan-cx70-15t-_JM",
     "categoria": "MLC161577",
-    "stock": 1,
+    "stock": 5,
     "condicion": "new"
   },
   {
@@ -7064,7 +7040,7 @@
     "imagen": "https://http2.mlstatic.com/D_979354-MLC111073813244_052026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-1970786841-sensor-de-posicion-eje-de-levas-jac-t6-t8-x200-20-diesel-_JM",
     "categoria": "MLC161577",
-    "stock": 2,
+    "stock": 1,
     "condicion": "new"
   },
   {
@@ -8045,7 +8021,7 @@
     "titulo": "Taquies Hidraulicos (juego 16) Great Wall Poer 2.0 Alemanes",
     "precio": 120990,
     "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_813513-MLC85061535514_052025-O.webp",
+    "imagen": "https://http2.mlstatic.com/D_921329-MLC123778980219_122026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2904791680-taquies-hidraulicos-juego-16-great-wall-poer-20-alemanes-_JM",
     "categoria": "MLC441062",
     "stock": 3,
@@ -8432,30 +8408,6 @@
     "imagen": "https://http2.mlstatic.com/D_672592-MLC117023401928_102026-O.webp",
     "link": "https://articulo.mercadolibre.cl/MLC-2282580235-valvula-pcv-jmc-new-vigus-plus-20-vigus-pro-20-_JM",
     "categoria": "MLC178771",
-    "stock": 1,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC2911818402",
-    "sku": "MXC3521AA",
-    "titulo": "Válvula Pcv O Tapa De Gases Maxus C35 2.0 Diesel",
-    "precio": 95990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_922349-MLC118129320196_102026-O.jpg",
-    "link": "https://articulo.mercadolibre.cl/MLC-2911818402-valvula-pcv-o-tapa-de-gases-maxus-c35-20-diesel-_JM",
-    "categoria": "MLC431175",
-    "stock": 2,
-    "condicion": "new"
-  },
-  {
-    "id": "MLC2840176284",
-    "sku": "G10207AA",
-    "titulo": "Válvula Pcv O Tapa De Gases Maxus G10 1.9 Diésel Negro",
-    "precio": 89990,
-    "moneda": "CLP",
-    "imagen": "https://http2.mlstatic.com/D_635021-MLC118129138140_102026-O.webp",
-    "link": "https://articulo.mercadolibre.cl/MLC-2840176284-valvula-pcv-o-tapa-de-gases-maxus-g10-19-diesel-negro-_JM",
-    "categoria": "MLC161619",
     "stock": 1,
     "condicion": "new"
   },
